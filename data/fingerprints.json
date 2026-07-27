@@ -1,0 +1,962 @@
+[
+ {
+  "url": "www.cantor8.io",
+  "setor": "Blockchain",
+  "title": "Cantor8: Enterprise Infrastructure for Canton Network",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": false,
+   "three": false
+  },
+  "fonts": [
+   "PP Neue Montreal",
+   "Fragment Mono"
+  ],
+  "hero": {
+   "words": 4,
+   "px": 72,
+   "vwPct": 5,
+   "fam": "PP Neue Montreal",
+   "w": "400",
+   "lh": 1,
+   "upper": false
+  },
+  "bodyBg": "rgb(4, 74, 179)",
+  "nSections": 7,
+  "sectionBgs": [
+   "rgb(255,255,255) x2",
+   "rgb(21,21,21) x1",
+   "rgb(4,74,179) x1"
+  ],
+  "video": {
+   "n": 0
+  },
+  "canvas": 1,
+  "lottieEls": 0,
+  "imgs": 47,
+  "docScreens": 15.4,
+  "pinSpacers": 0,
+  "sticky": 1,
+  "fixed": 1,
+  "marqueeEls": 1,
+  "cursor": false,
+  "preloader": false,
+  "frameSeqImgs": 3,
+  "reqs": 41
+ },
+ {
+  "url": "ponder.ai",
+  "setor": "IA",
+  "title": "Ponder",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": false,
+   "three": false
+  },
+  "fonts": [
+   "Lay Grotesk"
+  ],
+  "hero": {
+   "words": 3,
+   "px": 58,
+   "vwPct": 4,
+   "fam": "Lay Grotesk",
+   "w": "500",
+   "lh": 1,
+   "ls": "-0.576px",
+   "upper": false
+  },
+  "bodyBg": "rgb(2, 2, 2)",
+  "nSections": 8,
+  "sectionBgs": [
+   "rgb(2,2,2) x1"
+  ],
+  "video": {
+   "n": 6,
+   "auto": 6,
+   "loop": 6,
+   "bgLike": 6
+  },
+  "canvas": 0,
+  "lottieEls": 0,
+  "imgs": 80,
+  "docScreens": 16.9,
+  "pinSpacers": 1,
+  "sticky": 11,
+  "fixed": 3,
+  "marqueeEls": 1,
+  "cursor": false,
+  "preloader": false,
+  "frameSeqImgs": 6,
+  "reqs": 98
+ },
+ {
+  "url": "havenfoods.com",
+  "setor": "Alimentos",
+  "title": "Haven Foods",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": false,
+   "three": false
+  },
+  "fonts": [
+   "Pangram Sans",
+   "Friend"
+  ],
+  "hero": {
+   "words": 7,
+   "px": 71,
+   "vwPct": 4.9,
+   "fam": "Friend",
+   "w": "400",
+   "lh": 0.9,
+   "upper": true
+  },
+  "bodyBg": "rgb(255, 248, 234)",
+  "nSections": 9,
+  "sectionBgs": [
+   "rgb(27,36,81) x1"
+  ],
+  "video": {
+   "n": 2,
+   "auto": 2,
+   "loop": 2,
+   "bgLike": 2
+  },
+  "canvas": 1,
+  "lottieEls": 1,
+  "imgs": 47,
+  "docScreens": 11.5,
+  "pinSpacers": 0,
+  "sticky": 6,
+  "fixed": 3,
+  "marqueeEls": 0,
+  "cursor": false,
+  "preloader": false,
+  "frameSeqImgs": 1,
+  "reqs": 82
+ },
+ {
+  "url": "abetterlou.com",
+  "setor": "Saúde",
+  "title": "A Better Lou",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": false,
+   "three": false
+  },
+  "fonts": [
+   "PP Neue Montreal"
+  ],
+  "hero": {
+   "words": 7,
+   "px": 69,
+   "vwPct": 4.8,
+   "fam": "PP Neue Montreal",
+   "w": "500",
+   "lh": 1,
+   "upper": false
+  },
+  "bodyBg": "rgb(20, 11, 0)",
+  "nSections": 14,
+  "sectionBgs": [
+   "rgb(255,241,224) x6",
+   "rgb(20,11,0) x3"
+  ],
+  "video": {
+   "n": 4,
+   "auto": 0,
+   "loop": 4,
+   "bgLike": 0
+  },
+  "canvas": 1,
+  "lottieEls": 1,
+  "imgs": 79,
+  "docScreens": 18.9,
+  "pinSpacers": 1,
+  "sticky": 4,
+  "fixed": 2,
+  "marqueeEls": 0,
+  "cursor": false,
+  "preloader": false,
+  "frameSeqImgs": 2,
+  "reqs": 75
+ },
+ {
+  "url": "www.instituteofhealth.com",
+  "setor": "Educação/Saúde",
+  "title": "Institute of Health",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true,
+   "draggable": true,
+   "three": false
+  },
+  "fonts": [
+   "Lay Grotesk"
+  ],
+  "hero": {
+   "words": 7,
+   "px": 58,
+   "vwPct": 4,
+   "fam": "Lay Grotesk",
+   "w": "500",
+   "lh": 1,
+   "upper": false
+  },
+  "bodyBg": "rgb(230, 230, 230)",
+  "nSections": 10,
+  "sectionBgs": [
+   "rgb(230,230,230) x1",
+   "rgb(241,241,241) x1"
+  ],
+  "video": {
+   "n": 2,
+   "auto": 2,
+   "loop": 2,
+   "bgLike": 2
+  },
+  "canvas": 0,
+  "lottieEls": 0,
+  "imgs": 128,
+  "docScreens": 13.3,
+  "pinSpacers": 1,
+  "sticky": 4,
+  "fixed": 1,
+  "marqueeEls": 0,
+  "cursor": false,
+  "preloader": true,
+  "frameSeqImgs": 8,
+  "reqs": 117
+ },
+ {
+  "url": "diamondrosesanctuary.com",
+  "setor": "Wellness",
+  "title": "Diamond Rose Sanctuary",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true
+  },
+  "fonts": [
+   "Aime",
+   "NM"
+  ],
+  "hero": {
+   "words": 1,
+   "px": 85,
+   "vwPct": 5.9,
+   "fam": "Aime",
+   "w": "300",
+   "lh": 0.85,
+   "ls": "-4.2px",
+   "upper": true
+  },
+  "bodyBg": "rgb(223,215,201)",
+  "nSections": 12,
+  "sectionBgs": [
+   "rgb(223,215,201) x3",
+   "rgb(17,38,23) x1"
+  ],
+  "video": {
+   "n": 1,
+   "auto": 1,
+   "loop": 1,
+   "bgLike": 1,
+   "mux": true
+  },
+  "canvas": 1,
+  "imgs": 16,
+  "docScreens": 18.7,
+  "pinSpacers": 1,
+  "sticky": 1,
+  "fixed": 1,
+  "marqueeEls": 0,
+  "preloader": false,
+  "frameSeqImgs": 203,
+  "reqs": 247,
+  "nota": "FRAME-SCRUB 203 frames + video Mux m3u8"
+ },
+ {
+  "url": "frequencybreathwork.com",
+  "setor": "Wellness",
+  "title": "Frequency Breathwork",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true
+  },
+  "fonts": [
+   "Aime",
+   "Neue Montreal"
+  ],
+  "hero": {
+   "words": 5,
+   "px": 65,
+   "vwPct": 4.5,
+   "fam": "Aime",
+   "w": "300",
+   "lh": 1,
+   "upper": false
+  },
+  "bodyBg": "rgb(242,239,233)",
+  "nSections": 11,
+  "sectionBgs": [
+   "rgb(242,239,233) x3",
+   "rgb(223,215,201) x1"
+  ],
+  "video": {
+   "n": 14,
+   "auto": 2,
+   "loop": 14,
+   "bgLike": 2
+  },
+  "canvas": 1,
+  "imgs": 25,
+  "docScreens": 15.8,
+  "pinSpacers": 1,
+  "sticky": 1,
+  "fixed": 3,
+  "marqueeEls": 14,
+  "preloader": false,
+  "frameSeqImgs": 3,
+  "reqs": 69,
+  "nota": "14 videos loop (hover/inview) + 14 marquees"
+ },
+ {
+  "url": "onetech-tools.com",
+  "setor": "Indústria",
+  "title": "OneTech",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true
+  },
+  "fonts": [
+   "Suisse Intl",
+   "Neue Montreal"
+  ],
+  "hero": {
+   "words": 6,
+   "px": 60,
+   "vwPct": 4.2,
+   "fam": "Neue Montreal",
+   "w": "500",
+   "lh": 1,
+   "upper": false
+  },
+  "bodyBg": "rgb(13,13,13)",
+  "nSections": 18,
+  "sectionBgs": [
+   "rgb(13,13,13) x9",
+   "rgb(251,170,25) x1"
+  ],
+  "video": {
+   "n": 0
+  },
+  "canvas": 1,
+  "lottieEls": 1,
+  "imgs": 32,
+  "docScreens": 17.5,
+  "pinSpacers": 0,
+  "sticky": 1,
+  "fixed": 2,
+  "marqueeEls": 54,
+  "preloader": false,
+  "frameSeqImgs": 7,
+  "reqs": 83,
+  "nota": "dark + 1 seção AMARELA #FBAA19; 54 marquee els"
+ },
+ {
+  "url": "amritpalace.com",
+  "setor": "Hospitalidade",
+  "title": "Amrit Palace",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true
+  },
+  "fonts": [
+   "Satoshi",
+   "TT Ramillas Variable"
+  ],
+  "hero": {
+   "words": 1,
+   "px": 115,
+   "vwPct": 8,
+   "fam": "TT Ramillas Variable",
+   "w": "300",
+   "lh": 0.8,
+   "ls": "-4.6px",
+   "upper": true
+  },
+  "bodyBg": "rgb(216,203,184)",
+  "nSections": 10,
+  "sectionBgs": [
+   "rgb(216,203,184) x2",
+   "rgb(191,180,163) x1",
+   "rgb(41,38,34) x1"
+  ],
+  "video": {
+   "n": 1,
+   "auto": 1,
+   "loop": 1,
+   "bgLike": 1
+  },
+  "canvas": 1,
+  "lottieEls": 1,
+  "imgs": 69,
+  "docScreens": 11.4,
+  "pinSpacers": 0,
+  "sticky": 2,
+  "fixed": 1,
+  "marqueeEls": 15,
+  "preloader": false,
+  "frameSeqImgs": 3,
+  "reqs": 65,
+  "nota": "luxo = serif thin 1 palavra 8vw"
+ },
+ {
+  "url": "brantpaints.com",
+  "setor": "Tintas industriais",
+  "title": "BRANT",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true
+  },
+  "fonts": [
+   "Systemia"
+  ],
+  "hero": {
+   "words": 7,
+   "px": 69,
+   "vwPct": 4.8,
+   "fam": "Systemia",
+   "w": "500",
+   "lh": 0.95,
+   "ls": "-1.7px",
+   "upper": false
+  },
+  "bodyBg": "rgb(237,224,212)",
+  "nSections": 9,
+  "sectionBgs": [
+   "rgb(46,29,22) x2",
+   "rgb(237,224,212) x1"
+  ],
+  "video": {
+   "n": 20,
+   "auto": 20,
+   "loop": 20,
+   "bgLike": 20
+  },
+  "canvas": 0,
+  "imgs": 61,
+  "docScreens": 12.8,
+  "pinSpacers": 0,
+  "sticky": 7,
+  "fixed": 6,
+  "marqueeEls": 1,
+  "preloader": false,
+  "frameSeqImgs": 6,
+  "reqs": 59,
+  "nota": "20 videos bg autoplay/loop/muted — video-heavy máximo"
+ },
+ {
+  "url": "www.eathungrytiger.com",
+  "setor": "Food & Drink",
+  "title": "Hungry Tiger",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true
+  },
+  "fonts": [
+   "Salmond",
+   "Graphikx"
+  ],
+  "hero": {
+   "words": 2,
+   "px": 61,
+   "vwPct": 15.5,
+   "fam": "Salmond",
+   "w": "700",
+   "lh": 0.8,
+   "upper": true,
+   "nota": "mobile 390: 60px/15.5vw"
+  },
+  "bodyBg": "rgb(130,53,19)",
+  "nSections": 11,
+  "sectionBgs": [
+   "rgb(130,53,19)",
+   "rgb(250,174,51)",
+   "rgb(40,16,6)"
+  ],
+  "video": {
+   "n": 0
+  },
+  "canvas": 1,
+  "lottieEls": 1,
+  "imgs": 60,
+  "docScreens": 18,
+  "pinSpacers": 1,
+  "sticky": 3,
+  "fixed": 2,
+  "marqueeEls": 2,
+  "preloader": false,
+  "frameSeqImgs": 0,
+  "nota": "JAR = LOTTIE 16MB data-src canvas scrubada (analisado a fundo antes: clone local em hungry-tiger-clone/)"
+ },
+ {
+  "url": "www.myhealthprac.com",
+  "setor": "Saúde",
+  "title": "MyHealthPrac",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true,
+   "three": true
+  },
+  "fonts": [
+   "Neue Montreal"
+  ],
+  "hero": {
+   "words": 4,
+   "px": 72,
+   "vwPct": 5,
+   "fam": "Neue Montreal",
+   "w": "500",
+   "lh": 1.05,
+   "ls": "-1.8px",
+   "upper": false
+  },
+  "bodyBg": "rgb(212,210,207)",
+  "nSections": 13,
+  "sectionBgs": [
+   "rgb(241,241,241) x3",
+   "rgb(212,210,207) x2",
+   "rgb(1,1,1) x1"
+  ],
+  "video": {
+   "n": 1,
+   "loop": 1
+  },
+  "canvas": 1,
+  "imgs": 49,
+  "docScreens": 20.8,
+  "pinSpacers": 0,
+  "sticky": 9,
+  "fixed": 2,
+  "marqueeEls": 20,
+  "preloader": false,
+  "frameSeqImgs": 2,
+  "reqs": 63,
+  "nota": "THREE.JS = WebGL real; 20.8 telas"
+ },
+ {
+  "url": "oxiinstruments.com",
+  "setor": "Instrumentos musicais",
+  "title": "OXI Instruments",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "lottieSrc": true
+  },
+  "fonts": [
+   "Work Sans Variable",
+   "Fragment Mono"
+  ],
+  "hero": {
+   "words": 1,
+   "px": 302,
+   "vwPct": 21,
+   "fam": "Work Sans Variable",
+   "w": "400",
+   "lh": 0.7,
+   "ls": "-27px",
+   "upper": true
+  },
+  "bodyBg": "rgb(1,1,1)",
+  "nSections": 10,
+  "sectionBgs": [
+   "rgb(16,18,27) x1"
+  ],
+  "video": {
+   "n": 3,
+   "auto": 3,
+   "loop": 3,
+   "bgLike": 3
+  },
+  "canvas": 1,
+  "lottieEls": 1,
+  "imgs": 30,
+  "docScreens": 15.3,
+  "pinSpacers": 0,
+  "sticky": 4,
+  "fixed": 6,
+  "marqueeEls": 0,
+  "preloader": false,
+  "frameSeqImgs": 10,
+  "reqs": 106,
+  "nota": "hero = WORDMARK 302px/21vw"
+ },
+ {
+  "url": "www.thebanxhies.com",
+  "setor": "Artes cênicas",
+  "title": "The BanXhies",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true
+  },
+  "fonts": [
+   "Neue Haas Display",
+   "Vivaldi Mn"
+  ],
+  "hero": {
+   "words": 1,
+   "px": 72,
+   "vwPct": 5,
+   "fam": "Neue Haas Display",
+   "w": "500",
+   "lh": 1,
+   "ls": "-2.5px",
+   "upper": true
+  },
+  "bodyBg": "rgb(218,214,207)",
+  "nSections": 13,
+  "sectionBgs": [
+   "rgb(252,54,54) x3"
+  ],
+  "video": {
+   "n": 1,
+   "loop": 1
+  },
+  "canvas": 0,
+  "imgs": 40,
+  "docScreens": 12.9,
+  "pinSpacers": 0,
+  "sticky": 1,
+  "fixed": 7,
+  "marqueeEls": 32,
+  "preloader": false,
+  "frameSeqImgs": 6,
+  "reqs": 45,
+  "nota": "bege + VERMELHO #FC3636; par grotesk + SCRIPT caligráfica (Vivaldi)"
+ },
+ {
+  "url": "pashaink.com",
+  "setor": "Tatuagem",
+  "title": "Pasha Ink",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "swiper": true
+  },
+  "fonts": [
+   "Neue Montreal"
+  ],
+  "hero": {
+   "words": 4,
+   "px": 66,
+   "vwPct": 4.6,
+   "fam": "Neue Montreal",
+   "w": "700",
+   "lh": 0.8,
+   "ls": "-1.3px",
+   "upper": true
+  },
+  "bodyBg": "rgb(241,241,241)",
+  "nSections": 8,
+  "sectionBgs": [
+   "rgb(1,1,1) x1"
+  ],
+  "video": {
+   "n": 18,
+   "auto": 18,
+   "loop": 18,
+   "bgLike": 18
+  },
+  "canvas": 0,
+  "imgs": 23,
+  "docScreens": 7.1,
+  "pinSpacers": 0,
+  "sticky": 1,
+  "fixed": 3,
+  "marqueeEls": 0,
+  "preloader": false,
+  "frameSeqImgs": 6,
+  "reqs": 80,
+  "nota": "18 videos bg (portfolio em video); Swiper"
+ },
+ {
+  "url": "www.qrefinish.com",
+  "setor": "Automotivo",
+  "title": "Q-Refinish",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "splitType": true,
+   "lottieSrc": true
+  },
+  "fonts": [
+   "Matter"
+  ],
+  "hero": {
+   "words": 2,
+   "px": 72,
+   "vwPct": 5,
+   "fam": "Matter",
+   "w": "400",
+   "lh": 0.9,
+   "ls": "-2.9px",
+   "upper": false
+  },
+  "bodyBg": "rgb(1,1,1)",
+  "nSections": 12,
+  "sectionBgs": [
+   "rgb(1,1,1) x3",
+   "rgb(0,155,206) x1"
+  ],
+  "video": {
+   "n": 7,
+   "auto": 7,
+   "loop": 7,
+   "bgLike": 7
+  },
+  "canvas": 0,
+  "imgs": 33,
+  "docScreens": 13.4,
+  "pinSpacers": 0,
+  "sticky": 2,
+  "fixed": 1,
+  "marqueeEls": 17,
+  "preloader": false,
+  "frameSeqImgs": 3,
+  "reqs": 46,
+  "nota": "preto + AZUL #009BCE x1"
+ },
+ {
+  "url": "monolithstudio.com",
+  "setor": "Tatuagem",
+  "title": "Monolith Studio",
+  "stack": {
+   "webflow": true,
+   "gsap": false,
+   "ST": false,
+   "lenis": true,
+   "jq": true
+  },
+  "fonts": [
+   "SK Modernist"
+  ],
+  "hero": {
+   "words": 1,
+   "px": 285,
+   "vwPct": 19.8,
+   "fam": "SK Modernist",
+   "w": "700",
+   "lh": 0.7,
+   "ls": "-14px",
+   "upper": true
+  },
+  "bodyBg": "rgb(224,224,224)",
+  "nSections": 11,
+  "sectionBgs": [
+   "rgb(1,1,1) x4",
+   "rgb(224,224,224) x1"
+  ],
+  "video": {
+   "n": 3,
+   "auto": 3,
+   "loop": 3,
+   "bgLike": 3
+  },
+  "canvas": 2,
+  "lottieEls": 2,
+  "imgs": 87,
+  "docScreens": 14.5,
+  "pinSpacers": 0,
+  "sticky": 2,
+  "fixed": 1,
+  "marqueeEls": 14,
+  "preloader": false,
+  "frameSeqImgs": 8,
+  "reqs": 111,
+  "nota": "wordmark 285px/19.8vw; SEM GSAP (só Lenis + IX2 do Webflow!)"
+ },
+ {
+  "url": "q-industrial.com",
+  "setor": "Indústria",
+  "title": "Q-Industrial",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": true,
+   "lenis": true,
+   "jq": true,
+   "lottieEl": true
+  },
+  "fonts": [
+   "Q-L",
+   "Q-R",
+   "Q-M"
+  ],
+  "hero": {
+   "words": 8,
+   "px": 85,
+   "vwPct": 5.9,
+   "fam": "Q-L",
+   "w": "300",
+   "lh": 1,
+   "ls": "-1.7px",
+   "upper": false
+  },
+  "bodyBg": "rgb(1,1,1)",
+  "nSections": 6,
+  "sectionBgs": [
+   "rgb(1,1,1) x4"
+  ],
+  "video": {
+   "n": 2,
+   "loop": 2
+  },
+  "canvas": 0,
+  "lottieEls": 1,
+  "imgs": 21,
+  "docScreens": 8.3,
+  "pinSpacers": 0,
+  "sticky": 0,
+  "fixed": 4,
+  "marqueeEls": 0,
+  "preloader": false,
+  "frameSeqImgs": 2,
+  "reqs": 43,
+  "nota": "fontes batizadas da marca (Q-L/Q-R/Q-M); minimal 8.3 telas"
+ },
+ {
+  "url": "kieran-clarke.com",
+  "setor": "Cinema",
+  "title": "Kieran Clarke",
+  "stack": {
+   "webflow": true,
+   "gsap": true,
+   "ST": false,
+   "lenis": true,
+   "jq": true,
+   "splitType": true
+  },
+  "fonts": [
+   "Sohne"
+  ],
+  "hero": null,
+  "bodyBg": "rgb(111,111,111)",
+  "nSections": 17,
+  "sectionBgs": [
+   "rgb(2,2,2) x2",
+   "rgb(111,111,111) x1"
+  ],
+  "video": {
+   "n": 5,
+   "loop": 5,
+   "hover": true
+  },
+  "canvas": 0,
+  "imgs": 77,
+  "docScreens": 21.7,
+  "pinSpacers": 0,
+  "sticky": 4,
+  "fixed": 4,
+  "marqueeEls": 49,
+  "preloader": false,
+  "frameSeqImgs": 11,
+  "reqs": 64,
+  "nota": "portfolio filme: 21.7 telas, 49 marquees, videos em hover"
+ },
+ {
+  "url": "www.armur.co",
+  "setor": "Cinema",
+  "title": "Armur — Intro",
+  "stack": {
+   "webflow": true,
+   "gsap": false,
+   "ST": false,
+   "lenis": true,
+   "jq": true
+  },
+  "fonts": [
+   "Area Inktrap"
+  ],
+  "hero": null,
+  "bodyBg": "rgb(1,1,1)",
+  "nSections": 1,
+  "video": {
+   "n": 1,
+   "loop": 1
+  },
+  "canvas": 0,
+  "lottieEls": 2,
+  "imgs": 1,
+  "docScreens": 1,
+  "pinSpacers": 0,
+  "sticky": 0,
+  "fixed": 2,
+  "marqueeEls": 1,
+  "cursor": true,
+  "preloader": false,
+  "reqs": 15,
+  "nota": "PORTAL de 1 tela (intro) c/ cursor custom — página-cortina antes do site"
+ }
+]

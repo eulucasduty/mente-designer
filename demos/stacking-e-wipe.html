@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Demo — Stacking (cortina vertical) + Wipe (cortina lateral)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --disp:"Anton",sans-serif; --sans:"Archivo",system-ui,sans-serif; --mono:ui-monospace,"Cascadia Code",Consolas,monospace;
+  --acid:#C6FF00; --ease:cubic-bezier(.19,1,.22,1); --pad:clamp(20px,4vw,64px);
+}
+*{box-sizing:border-box}
+body{margin:0; background:#050505; color:#F5F5F5; font-family:var(--sans); -webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0; font-family:var(--disp); font-weight:400; text-transform:uppercase; letter-spacing:.01em; line-height:.9}
+.mono{font-family:var(--mono); font-size:12px; letter-spacing:.24em; text-transform:uppercase}
+.wrap{max-width:1200px; margin:0 auto; padding:0 var(--pad)}
+
+/* progresso no topo */
+.prog{position:fixed; top:0; left:0; right:0; height:3px; z-index:99; background:var(--acid); transform-origin:0; transform:scaleX(0)}
+
+/* intro */
+.intro{min-height:100svh; display:flex; flex-direction:column; justify-content:center; position:relative}
+.intro .mono{color:var(--acid)}
+.intro h1{font-size:clamp(3rem,11vw,10rem); margin:16px 0}
+.intro p{max-width:52ch; color:#B9B9B9; font-size:clamp(1rem,1.4vw,1.3rem)}
+.intro .hint{position:absolute; bottom:26px; left:var(--pad); font-family:var(--mono); font-size:11px; letter-spacing:.25em; text-transform:uppercase; color:#6E6E6E; display:flex; align-items:center; gap:12px}
+.intro .hint .bar{width:60px; height:1px; background:var(--acid); transform-origin:left}
+
+/* ====== EFEITO 1: STACKING (cada painel gruda e o próximo cobre) ====== */
+.stack{position:relative}
+.panel{position:sticky; top:0; min-height:100svh; display:flex; align-items:center; overflow:hidden;
+  box-shadow:0 -30px 60px rgba(0,0,0,.5)} /* sombra no topo = você vê a "borda que cobre" */
+.panel .num{font-family:var(--disp); font-size:clamp(6rem,26vw,26rem); line-height:.8; opacity:.14; position:absolute; right:var(--pad); top:50%; transform:translateY(-50%)}
+.panel .body{position:relative; z-index:2}
+.panel h2{font-size:clamp(2.4rem,7vw,6.4rem); max-width:16ch}
+.panel p{max-width:44ch; margin-top:20px; font-size:clamp(1rem,1.4vw,1.25rem)}
+.panel .tag{display:inline-block; margin-bottom:22px; padding:8px 14px; border-radius:999px; font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase}
+/* peles dos painéis (fundos OPACOS — requisito do efeito) */
+.p1{background:#0A0A0B; color:#F5F5F5}          .p1 .tag{border:1px solid #333; color:#C6FF00}
+.p2{background:#D97757; color:#1C0F08}           .p2 .tag{background:#1C0F08; color:#D97757}
+.p3{background:#1A2E24; color:#DDECE3}           .p3 .tag{background:#DDECE3; color:#1A2E24}
+.p4{background:#EDE7DA; color:#20242A}           .p4 .tag{background:#20242A; color:#EDE7DA}
+.p5{background:#C6FF00; color:#0A0F00}           .p5 .tag{background:#0A0F00; color:#C6FF00}
+
+/* ====== EFEITO 2: WIPE (cortina lateral com clip-path) ====== */
+.wipeSec{position:relative; z-index:3; background:#050505; padding:clamp(90px,14vw,190px) 0}
+.wipeSec .head{margin-bottom:56px}
+.wipeSec .head h2{font-size:clamp(2.4rem,7vw,6rem)}
+.wipeSec .head .mono{color:var(--acid); display:block; margin-bottom:16px}
+.wipeGrid{display:grid; gap:26px; grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.wipeCard{position:relative; border-radius:18px; overflow:hidden; aspect-ratio:4/3; display:grid; place-items:center; text-align:center}
+.wipeCard .fill{position:absolute; inset:0}
+.wipeCard .lbl{position:relative; z-index:2; font-family:var(--disp); font-size:clamp(1.4rem,3vw,2.4rem); text-transform:uppercase; color:#0A0F00; mix-blend-mode:difference; padding:0 16px}
+.wipeCard .cap{position:absolute; left:16px; bottom:14px; z-index:2; font-family:var(--mono); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:#0A0F00; background:rgba(198,255,0,.9); padding:6px 10px; border-radius:8px}
+.w1 .fill{background:linear-gradient(120deg,#C6FF00,#8fce00)}
+.w2 .fill{background:linear-gradient(120deg,#D97757,#c15f3c)}
+.w3 .fill{background:linear-gradient(120deg,#DDECE3,#a9c9be)}
+
+/* outro */
+.end{min-height:70svh; display:grid; place-items:center; text-align:center; background:#050505; position:relative; z-index:3}
+.end h2{font-size:clamp(2rem,5vw,4rem)}
+.end p{color:#8E8E8E; margin-top:16px; font-family:var(--mono); font-size:12px; letter-spacing:.14em; text-transform:uppercase}
+[data-rise]{opacity:0; transform:translateY(30px)}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="wrap">
+    <span class="mono" data-rise>[ mente-designer · demo ]</span>
+    <h1 data-rise>Stacking<br>&amp; Wipe</h1>
+    <p data-rise>Os dois efeitos de "cortina" que você pediu. <b style="color:#fff">Role devagar</b> pra sentir: primeiro as seções que <b style="color:#fff">sobem cobrindo</b> umas às outras (stacking), depois a máscara que <b style="color:#fff">fecha pelas laterais</b> (wipe).</p>
+  </div>
+  <div class="hint" data-rise><span class="bar"></span> role para começar</div>
+</section>
+
+<!-- EFEITO 1 — STACKING -->
+<div class="stack">
+  <section class="panel p1">
+    <div class="wrap body">
+      <span class="tag">Efeito · Stacking sections</span>
+      <h2>Cada seção gruda no topo…</h2>
+      <p>…e a próxima sobe <b>por cima</b> dela. Repare na sombra na borda de cima quando a seção seguinte te cobre.</p>
+    </div>
+    <div class="num">01</div>
+  </section>
+  <section class="panel p2">
+    <div class="wrap body">
+      <span class="tag">Sinônimos</span>
+      <h2>Stack scroll. Sticky stack.</h2>
+      <p>É a mesma família: "stacking cards", "cover reveal", "cortina vertical". Fundo <b>opaco</b> é o segredo — senão você veria através.</p>
+    </div>
+    <div class="num">02</div>
+  </section>
+  <section class="panel p3">
+    <div class="wrap body">
+      <span class="tag">Como funciona</span>
+      <h2>É só position: sticky.</h2>
+      <p>Zero mágica: cada painel é <code>sticky; top:0</code> e o de baixo no HTML pinta por cima. Painéis de 1 tela = versão limpa.</p>
+    </div>
+    <div class="num">03</div>
+  </section>
+  <section class="panel p4">
+    <div class="wrap body">
+      <span class="tag">Regra de ouro</span>
+      <h2>Todos precisam ser sticky.</h2>
+      <p>Se um painel do meio for estático, o anterior "reaparece" quando ele rola embora. Ou todos grudam, ou nenhum.</p>
+    </div>
+    <div class="num">04</div>
+  </section>
+  <section class="panel p5">
+    <div class="wrap body">
+      <span class="tag">Foi isso</span>
+      <h2>Isto é o "vem subindo".</h2>
+      <p>O efeito que faltava nos 5 sites. Agora role mais pra ver a cortina lateral →</p>
+    </div>
+    <div class="num">05</div>
+  </section>
+</div>
+
+<!-- EFEITO 2 — WIPE -->
+<section class="wipeSec">
+  <div class="wrap">
+    <div class="head">
+      <span class="mono">Efeito · Clip-path wipe</span>
+      <h2 data-rise>Cortina lateral</h2>
+    </div>
+    <div class="wipeGrid">
+      <div class="wipeCard w1"><div class="fill" data-wipe="side"></div><span class="lbl">Das laterais</span><span class="cap">inset(0 50% 0 50%) → 0</span></div>
+      <div class="wipeCard w2"><div class="fill" data-wipe="up"></div><span class="lbl">De baixo</span><span class="cap">inset(100% 0 0 0) → 0</span></div>
+      <div class="wipeCard w3"><div class="fill" data-wipe="iris"></div><span class="lbl">Íris</span><span class="cap">circle(0%) → circle(75%)</span></div>
+    </div>
+    <p style="color:#8E8E8E; margin-top:34px; max-width:56ch">É o mesmo `clip-path` que já usamos pra "abrir" as fotos nos 5 sites — só mudando o eixo. Passe o scroll pra frente e pra trás: as máscaras seguem a barra.</p>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap">
+    <h2 data-rise>Fim da demo</h2>
+    <p data-rise>catálogo completo em catalogo-efeitos.md</p>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+"use strict";
+gsap.registerPlugin(ScrollTrigger);
+var lenis=null;
+try{
+  lenis=new Lenis({duration:1.15,lerp:.09,smoothWheel:true});
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(function(t){lenis.raf(t*1000)}); gsap.ticker.lagSmoothing(0);
+}catch(e){}
+
+/* barra de progresso */
+gsap.to('#prog',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+
+/* entradas simples */
+gsap.utils.toArray('[data-rise]').forEach(function(el){
+  gsap.to(el,{y:0,autoAlpha:1,duration:.9,ease:'power3.out',
+    scrollTrigger:{trigger:el,start:'top 92%',once:true}});
+});
+gsap.to('.intro [data-rise]',{y:0,autoAlpha:1,duration:1,stagger:.12,ease:'power3.out',delay:.15});
+gsap.to('.intro .hint .bar',{scaleX:1,duration:1,ease:'power2.out',delay:.6});
+
+/* --- EFEITO 1: um leve zoom-out no painel que está sendo COBERTO,
+       pra deixar a profundidade do stacking ainda mais óbvia --- */
+var panels=gsap.utils.toArray('.panel');
+panels.forEach(function(p,i){
+  if(i===panels.length-1) return;
+  gsap.fromTo(p,{scale:1,filter:'brightness(1)'},{scale:.94,filter:'brightness(.7)',ease:'none',
+    scrollTrigger:{trigger:panels[i+1],start:'top bottom',end:'top top',scrub:true}});
+});
+
+/* --- EFEITO 2: wipes com clip-path, amarrados ao scroll --- */
+var wipes={
+  side:['inset(0 50% 0 50%)','inset(0% 0% 0% 0%)'],
+  up:['inset(100% 0 0 0)','inset(0% 0 0 0)'],
+  iris:['circle(0% at 50% 50%)','circle(75% at 50% 50%)']
+};
+gsap.utils.toArray('[data-wipe]').forEach(function(el){
+  var w=wipes[el.dataset.wipe];
+  gsap.fromTo(el,{clipPath:w[0]},{clipPath:w[1],ease:'none',
+    scrollTrigger:{trigger:el.closest('.wipeCard'),start:'top 82%',end:'top 32%',scrub:true}});
+});
+})();
+</script>
+</body>
+</html>
